@@ -1,0 +1,12 @@
+{
+  "lambdaARN": "arn:aws:lambda:us-west-2:YOUR_ACCOUNT_ID:function:power-tuning-demo",
+  "powerValues": [128, 256, 512, 1024, 1536, 2048],
+  "num": 10,
+  "payload": {
+    "rounds": 250000
+  },
+  "strategy": "cost",
+  "autoOptimize": false,
+  "parallelInvocation": false,
+  "includeOutputResults": true
+}

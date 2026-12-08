@@ -1,0 +1,7 @@
+memory_mb,invocations,avg_duration_ms,avg_billed_duration_ms,p95_end_to_end_ms,error_rate_pct,cost_per_invocation_usd,notes
+128,,,,,,,
+256,,,,,,,
+512,,,,,,,
+1024,,,,,,,
+1536,,,,,,,
+2048,,,,,,,
